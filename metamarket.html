@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="midnight">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Meta Market — Genesis Technologies</title>
+<meta name="description" content="Meta Market is a centralized NFT marketplace bridging isolated metaverses with a shared GEN token economy.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%234FC8B8' stroke-width='1.5' opacity='0.6'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23E2A33B' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23E2A33B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3z"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.6 3.9L2.7 18a1.6 1.6 0 001.4 2.4h15.8a1.6 1.6 0 001.4-2.4L13.4 3.9a1.6 1.6 0 00-2.8 0z"/><path d="M12 9.5v4"/><circle cx="12" cy="17" r=".6" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+<symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="4"/><path d="M16.5 16.5L21 21"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l-5-6 5-6"/><path d="M15 6l5 6-5 6"/></symbol>
+<symbol id="i-smartphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.2"/><path d="M10 18h4"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01"/><path d="M7 17h.01"/></symbol>
+<symbol id="i-checkshield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-blocks" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8.5" width="6.5" height="6.5" rx="1.4"/><rect x="14.5" y="8.5" width="6.5" height="6.5" rx="1.4"/><path d="M9.5 11.8h5"/></symbol>
+<symbol id="i-megaphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5v3a2 2 0 002 2h1l3.2 4.8V5.7L6 10.5H5a2 2 0 00-2 2z"/><path d="M13.2 8a4.3 4.3 0 010 8"/><path d="M16.3 5a8.3 8.3 0 010 14"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M4.2 4.2l2.2 2.2M17.6 17.6l2.2 2.2M2.5 12h3M18.5 12h3M4.2 19.8l2.2-2.2M17.6 6.4l2.2-2.2"/></symbol>
+<symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16v12H8.5L4 20.5z"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8" r="3.2"/><path d="M2.5 19.5c0-3.3 2.6-5.6 6-5.6s6 2.3 6 5.6"/><circle cx="17.2" cy="8.7" r="2.5"/><path d="M15 14c2.7.4 4.5 2.5 4.5 5.5"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.7 7-12.3A7 7 0 005 8.7C5 14.3 12 21 12 21z"/><circle cx="12" cy="8.7" r="2.4"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M13 6l6 6-6 6"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.4 2.5 3.8 5.7 3.8 9s-1.4 6.5-3.8 9c-2.4-2.5-3.8-5.7-3.8-9s1.4-6.5 3.8-9z"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+<symbol id="i-eyeoff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 10.6a2 2 0 002.9 2.9"/><path d="M9.5 5.1A10 10 0 0112 5c5 0 9 4 10 7-.8.9-1.9 2-3.3 2.9M6 6.3C4.2 7.7 2.8 9.4 2 12c1 3 5 7 10 7 1 0 2-.1 2.9-.4"/></symbol>
+<symbol id="i-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2.5l3 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.3 5.8 20.7l1.5-6.7-5.1-4.6 6.8-.7L12 2.5z"/></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8.5h2.5V5.5h-2.5c-2 0-3.5 1.6-3.5 3.6V11H9v3h2.5v6.5H14V14h2.3l.4-3H14V9.3c0-.5.3-.8.7-.8z"/></symbol>
+<symbol id="i-twitter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16"/><path d="M20 4L4 20"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2.2"/><path d="M7.3 10.3V17M7.3 7.3v.05M11.3 17v-4.3c0-1.4 1-2.4 2.4-2.4s2.4 1 2.4 2.4V17M11.3 10.3V17"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12.5"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="1.4"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.4"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.4"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.4"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6.5" width="18" height="13" rx="2"/><path d="M3 10.5h18"/><path d="M16 14.5h2.5"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.3 14.2c.4.9 1.3 1.4 2.5 1.4 1.6 0 2.7-.8 2.7-2 0-1.1-.9-1.6-2.5-2-1.6-.4-2.5-.9-2.5-2 0-1.2 1.1-2 2.7-2 1.2 0 2.1.5 2.5 1.4M12 7.3v9.4"/></symbol>
+<symbol id="i-bowl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h17a8 6.2 0 01-17 0z"/><path d="M8 12c0-2.8 1.8-5 4-5s4 2.2 4 5"/><path d="M12 4.2V7"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v18"/><path d="M5 4.5h13l-3 4 3 4H5"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3.2 2"/></symbol>
+<symbol id="i-headset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13.5v-2a8 8 0 0116 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.4"/><rect x="17" y="13" width="4" height="6" rx="1.4"/><path d="M19 19.5c0 1.4-1.4 2.5-3 2.5h-2"/></symbol>
+<symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 13l3.5-4"/><path d="M8 5.5L9 7M16 5.5L15 7"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.7"/><path d="M21 16.5l-5.5-5-3.7 3.7-2-1.8-6.8 6.1"/></symbol>
+<symbol id="i-fileleak" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v13a1 1 0 01-1 1H7a1 1 0 01-1-1V4a1 1 0 011-1z"/><path d="M14 3v4h4"/><path d="M9 13h6M9 16.5h4"/></symbol>
+<symbol id="i-network" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="13" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.6 7.3L10.6 11.6M17.4 7.3L13.4 11.6M10.6 14.4L6.6 17.7M13.4 14.4L17.4 17.7"/></symbol>
+</defs>
+</svg>
+<header class="nav" id="siteNav">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="Genesis Technologies home">
+      <svg class="nav__logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="14" fill="none" stroke="var(--teal)" stroke-width="1.3" opacity="0.55"/>
+        <circle cx="16" cy="16" r="9.5" fill="none" stroke="var(--amber)" stroke-width="1.3" opacity="0.85"/>
+        <circle cx="16" cy="16" r="3.2" fill="var(--amber)"/>
+      </svg>
+      Genesis<span>.</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html" data-nav="index.html">Home</a>
+      <a href="about.html" data-nav="about.html">About</a>
+      <div class="nav__dropdown">
+        <a href="#" data-nav="products" onclick="return false">Products <svg width="13" height="13"><use href="#i-chevron"/></svg></a>
+        <div class="nav__menu">
+          <a href="orion.html"><svg width="16" height="16"><use href="#i-globe"/></svg>Orion Browser</a>
+          <a href="whistleaks.html"><svg width="16" height="16"><use href="#i-megaphone"/></svg>Whistleaks</a>
+          <a href="vpn.html"><svg width="16" height="16"><use href="#i-lock"/></svg>Genesis VPN</a>
+          <a href="hosting.html"><svg width="16" height="16"><use href="#i-server"/></svg>Tor Hosting</a>
+          <a href="metamarket.html"><svg width="16" height="16"><use href="#i-coin"/></svg>Meta Market</a>
+          <a href="foodtracker.html"><svg width="16" height="16"><use href="#i-bowl"/></svg>Food Tracker</a>
+        </div>
+      </div>
+      <a href="contact.html" data-nav="contact.html">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="contact.html" class="btn btn--primary btn--sm">Get in touch</a>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav__mobile">
+    <a href="index.html" data-nav="index.html">Home</a>
+    <a href="about.html" data-nav="about.html">About</a>
+    <a href="orion.html">Orion Browser</a>
+    <a href="whistleaks.html">Whistleaks</a>
+    <a href="vpn.html">Genesis VPN</a>
+    <a href="hosting.html">Tor Hosting</a>
+    <a href="metamarket.html">Meta Market</a>
+    <a href="foodtracker.html">Food Tracker</a>
+    <a href="contact.html" data-nav="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn--primary btn--block">Get in touch</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero hero--page">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero__inner">
+      <div class="hero__content">
+        <span class="eyebrow">Meta Market</span>
+        <h1>One marketplace. Every metaverse.</h1>
+        <p class="lead">A centralized NFT marketplace built to bridge isolated virtual worlds, so digital assets can move with you wherever you go.</p>
+        <div class="hero__actions">
+          <a href="#mint" class="btn btn--primary">How to mint <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+          <a href="#tokenomics" class="btn btn--outline">View tokenomics</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="stats reveal">
+      <div class="stat">
+        <div class="stat__num"><span data-count="12480">0</span></div>
+        <div class="stat__label">Total Items</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="3260">0</span></div>
+        <div class="stat__label">Total Owners</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="0.85">0</span></div>
+        <div class="stat__label">Floor Price (ETH)</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="1240">0</span></div>
+        <div class="stat__label">Volume Traded (ETH)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid-2 reveal">
+      <div class="card">
+        <span class="eyebrow">The problem</span>
+        <h3 style="margin-top:0.4rem">Metaverses are isolated</h3>
+        <p>Each metaverse operates independently, preventing it from tapping into a larger interconnected user base. This fragmented approach limits engagement and collaboration, and holds back the metaverse's potential for growth.</p>
+      </div>
+      <div class="card">
+        <span class="eyebrow eyebrow--teal">The solution</span>
+        <h3 style="margin-top:0.4rem">Connecting metaverses</h3>
+        <p>Interlinking virtual platforms lets users seamlessly transition between worlds — enriching their experience and fostering a more integrated community.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="tokenomics">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow eyebrow--teal">Minting rewards</span>
+      <h2>GEN token allocation</h2>
+      <p>The GEN token has a fixed supply of 2 billion, distributed to support the ecosystem's growth and stability.</p>
+    </div>
+    <div class="donut-wrap reveal">
+      <div class="donut" style="background:conic-gradient(from 0deg, #E2A33B 0deg 54deg, #4FC8B8 54deg 126deg, #C97B2E 126deg 180deg, #3a9fb0 180deg 270deg, #F2BB5C 270deg 306deg, #6FE0D0 306deg 324deg, #8B8780 324deg 360deg)">
+        <div class="donut-center"><strong>2B</strong><span>GEN supply</span></div>
+      </div>
+      <ul class="donut-legend">
+        <li><span class="swatch" style="background:#E2A33B"></span>Initial Offering<strong>15%</strong></li>
+        <li><span class="swatch" style="background:#4FC8B8"></span>Gaming Rewards Pool<strong>20%</strong></li>
+        <li><span class="swatch" style="background:#C97B2E"></span>Founders &amp; Team<strong>15%</strong></li>
+        <li><span class="swatch" style="background:#3a9fb0"></span>Foundation Reserve<strong>25%</strong></li>
+        <li><span class="swatch" style="background:#F2BB5C"></span>Ecosystem Growth<strong>10%</strong></li>
+        <li><span class="swatch" style="background:#6FE0D0"></span>Advisors<strong>5%</strong></li>
+        <li><span class="swatch" style="background:#8B8780"></span>Public Sale<strong>10%</strong></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="mint">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">How to mint</span>
+      <h2>From wallet to NFT in four steps</h2>
+    </div>
+    <div class="process reveal">
+      <div class="process-step">
+        <div class="process-step__num">01</div>
+        <h4>Connect Your Wallet</h4>
+        <p>Connect the digital wallet you use to store cryptocurrencies and NFTs — it's how you'll pay for minting.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step__num">02</div>
+        <h4>Select Your Quantity</h4>
+        <p>Choose how many NFTs to mint — one, or multiple, depending on what's available and your preference.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step__num">03</div>
+        <h4>Confirm the Transaction</h4>
+        <p>Approve the minting cost, double-check the details, and confirm the transaction from your wallet.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step__num">04</div>
+        <h4>Receive Your NFTs</h4>
+        <p>Once confirmed, your new NFTs land in your wallet — yours to keep, sell or trade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="grid grid-2 reveal" style="align-items:center">
+      <div>
+        <span class="eyebrow eyebrow--teal">Meta Store</span>
+        <h2>Hundreds of shareable assets, usable across games</h2>
+        <p>Assets are categorized by rarity and generated with numerous unique elements. They're stored as ERC-721 tokens on the Ethereum blockchain, and hosted on IPFS.</p>
+        <div class="row gap-sm" style="margin-top:1.2rem;flex-wrap:wrap">
+          <span class="pill">ERC-721</span><span class="pill">ETHEREUM</span><span class="pill">IPFS</span>
+        </div>
+      </div>
+      <div class="card text-center">
+        <div class="icon-circle" style="margin:0 auto"><svg width="26" height="26"><use href="#i-image"/></svg></div>
+        <h3>Meta Store assets</h3>
+        <p>Rarity-tiered digital items ready to carry across connected worlds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Roadmap</span>
+      <h2>Where Meta Market is headed</h2>
+    </div>
+    <ul class="roadmap-list reveal">
+      <li><svg><use href="#i-check"/></svg>Create a centralized marketplace where gamers can easily access and purchase digital assets, including in-game items and virtual currencies.</li>
+      <li><svg><use href="#i-check"/></svg>Add more products and services by partnering with additional game developers and integrating more payment options, including cryptocurrencies.</li>
+      <li><svg><use href="#i-check"/></svg>Offer customization options for our SDK and API, so developers can build tailored gaming environments on the centralized marketplace.</li>
+      <li><svg><use href="#i-check"/></svg>Provide extensive support, resources and incentives to encourage developers to integrate our marketplace into their games.</li>
+      <li><svg><use href="#i-check"/></svg>Introduce in-game assets as NFTs with detailed descriptions, so gamers can buy, sell and trade them within the marketplace.</li>
+      <li><svg><use href="#i-check"/></svg>Convert the marketplace into a customizable bridge between metaverses, letting gamers move digital assets across virtual worlds.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="grid grid-2 reveal" style="align-items:center">
+      <div>
+        <span class="eyebrow eyebrow--teal">From the team</span>
+        <h3>We're a team of creatives, excited about unique ideas.</h3>
+      </div>
+      <div class="card">
+        <p style="font-size:1.05rem;color:var(--paper)">"Your company's innovative approach to the metaverse, and its potential to bridge different virtual worlds, is truly inspiring."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <h2>Let's discuss collaboration</h2>
+        <p>Let's talk about how we can work together and make a significant impact on this evolving digital landscape.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a href="contact.html" class="btn btn--primary">Get in touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="14" fill="none" stroke="var(--teal)" stroke-width="1.3" opacity="0.55"/>
+            <circle cx="16" cy="16" r="9.5" fill="none" stroke="var(--amber)" stroke-width="1.3" opacity="0.85"/>
+            <circle cx="16" cy="16" r="3.2" fill="var(--amber)"/>
+          </svg>
+          Genesis<span>.</span>
+        </div>
+        <p>Genesis Technologies is dedicated to helping businesses evolve their existing infrastructure into more secure, private Web 3.0 frameworks.</p>
+        <div class="footer__social">
+          <a href="https://www.facebook.com/people/Orion-Hiddentechnologies/100081006481170/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="16" height="16"><use href="#i-facebook"/></svg></a>
+          <a href="https://twitter.com/Oriontechnolog8" target="_blank" rel="noopener" aria-label="Twitter"><svg width="16" height="16"><use href="#i-twitter"/></svg></a>
+          <a href="https://www.instagram.com/accounts/login/?next=/orionhiddentechnologies/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="16" height="16"><use href="#i-instagram"/></svg></a>
+          <a href="https://www.linkedin.com/company/genesis-hidden-technologies/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="16" height="16"><use href="#i-linkedin"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Useful Links</h5>
+        <ul>
+          <li><a href="index.html#news">News</a></li>
+          <li><a href="index.html#process">Our Process</a></li>
+          <li><a href="index.html#team">Team</a></li>
+          <li><a href="index.html#contact-form">Knowledge Base</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="orion.html">Orion Browser</a></li>
+          <li><a href="whistleaks.html">Whistleaks</a></li>
+          <li><a href="vpn.html">Genesis VPN</a></li>
+          <li><a href="hosting.html">Tor Hosting</a></li>
+          <li><a href="foodtracker.html">Food Tracker</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year></span> Genesis Technologies. All rights reserved.</span>
+      <span>75 H2-Block, Wapda Town, Lahore, Pakistan</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

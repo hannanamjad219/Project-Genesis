@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="midnight">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Food Tracker — Genesis Technologies</title>
+<meta name="description" content="Food Tracker helps you log daily calorie intake with a focus on traditional Pakistani cuisine.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%234FC8B8' stroke-width='1.5' opacity='0.6'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23E2A33B' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23E2A33B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3z"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.6 3.9L2.7 18a1.6 1.6 0 001.4 2.4h15.8a1.6 1.6 0 001.4-2.4L13.4 3.9a1.6 1.6 0 00-2.8 0z"/><path d="M12 9.5v4"/><circle cx="12" cy="17" r=".6" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+<symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="4"/><path d="M16.5 16.5L21 21"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l-5-6 5-6"/><path d="M15 6l5 6-5 6"/></symbol>
+<symbol id="i-smartphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.2"/><path d="M10 18h4"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01"/><path d="M7 17h.01"/></symbol>
+<symbol id="i-checkshield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-blocks" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8.5" width="6.5" height="6.5" rx="1.4"/><rect x="14.5" y="8.5" width="6.5" height="6.5" rx="1.4"/><path d="M9.5 11.8h5"/></symbol>
+<symbol id="i-megaphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5v3a2 2 0 002 2h1l3.2 4.8V5.7L6 10.5H5a2 2 0 00-2 2z"/><path d="M13.2 8a4.3 4.3 0 010 8"/><path d="M16.3 5a8.3 8.3 0 010 14"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M4.2 4.2l2.2 2.2M17.6 17.6l2.2 2.2M2.5 12h3M18.5 12h3M4.2 19.8l2.2-2.2M17.6 6.4l2.2-2.2"/></symbol>
+<symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16v12H8.5L4 20.5z"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8" r="3.2"/><path d="M2.5 19.5c0-3.3 2.6-5.6 6-5.6s6 2.3 6 5.6"/><circle cx="17.2" cy="8.7" r="2.5"/><path d="M15 14c2.7.4 4.5 2.5 4.5 5.5"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.7 7-12.3A7 7 0 005 8.7C5 14.3 12 21 12 21z"/><circle cx="12" cy="8.7" r="2.4"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M13 6l6 6-6 6"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.4 2.5 3.8 5.7 3.8 9s-1.4 6.5-3.8 9c-2.4-2.5-3.8-5.7-3.8-9s1.4-6.5 3.8-9z"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+<symbol id="i-eyeoff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 10.6a2 2 0 002.9 2.9"/><path d="M9.5 5.1A10 10 0 0112 5c5 0 9 4 10 7-.8.9-1.9 2-3.3 2.9M6 6.3C4.2 7.7 2.8 9.4 2 12c1 3 5 7 10 7 1 0 2-.1 2.9-.4"/></symbol>
+<symbol id="i-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2.5l3 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.3 5.8 20.7l1.5-6.7-5.1-4.6 6.8-.7L12 2.5z"/></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8.5h2.5V5.5h-2.5c-2 0-3.5 1.6-3.5 3.6V11H9v3h2.5v6.5H14V14h2.3l.4-3H14V9.3c0-.5.3-.8.7-.8z"/></symbol>
+<symbol id="i-twitter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16"/><path d="M20 4L4 20"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2.2"/><path d="M7.3 10.3V17M7.3 7.3v.05M11.3 17v-4.3c0-1.4 1-2.4 2.4-2.4s2.4 1 2.4 2.4V17M11.3 10.3V17"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12.5"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="1.4"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.4"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.4"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.4"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6.5" width="18" height="13" rx="2"/><path d="M3 10.5h18"/><path d="M16 14.5h2.5"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.3 14.2c.4.9 1.3 1.4 2.5 1.4 1.6 0 2.7-.8 2.7-2 0-1.1-.9-1.6-2.5-2-1.6-.4-2.5-.9-2.5-2 0-1.2 1.1-2 2.7-2 1.2 0 2.1.5 2.5 1.4M12 7.3v9.4"/></symbol>
+<symbol id="i-bowl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h17a8 6.2 0 01-17 0z"/><path d="M8 12c0-2.8 1.8-5 4-5s4 2.2 4 5"/><path d="M12 4.2V7"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v18"/><path d="M5 4.5h13l-3 4 3 4H5"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3.2 2"/></symbol>
+<symbol id="i-headset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13.5v-2a8 8 0 0116 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.4"/><rect x="17" y="13" width="4" height="6" rx="1.4"/><path d="M19 19.5c0 1.4-1.4 2.5-3 2.5h-2"/></symbol>
+<symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 13l3.5-4"/><path d="M8 5.5L9 7M16 5.5L15 7"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.7"/><path d="M21 16.5l-5.5-5-3.7 3.7-2-1.8-6.8 6.1"/></symbol>
+<symbol id="i-fileleak" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v13a1 1 0 01-1 1H7a1 1 0 01-1-1V4a1 1 0 011-1z"/><path d="M14 3v4h4"/><path d="M9 13h6M9 16.5h4"/></symbol>
+<symbol id="i-network" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="13" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.6 7.3L10.6 11.6M17.4 7.3L13.4 11.6M10.6 14.4L6.6 17.7M13.4 14.4L17.4 17.7"/></symbol>
+</defs>
+</svg>
+<header class="nav" id="siteNav">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="Genesis Technologies home">
+      <svg class="nav__logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="14" fill="none" stroke="var(--teal)" stroke-width="1.3" opacity="0.55"/>
+        <circle cx="16" cy="16" r="9.5" fill="none" stroke="var(--amber)" stroke-width="1.3" opacity="0.85"/>
+        <circle cx="16" cy="16" r="3.2" fill="var(--amber)"/>
+      </svg>
+      Genesis<span>.</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html" data-nav="index.html">Home</a>
+      <a href="about.html" data-nav="about.html">About</a>
+      <div class="nav__dropdown">
+        <a href="#" data-nav="products" onclick="return false">Products <svg width="13" height="13"><use href="#i-chevron"/></svg></a>
+        <div class="nav__menu">
+          <a href="orion.html"><svg width="16" height="16"><use href="#i-globe"/></svg>Orion Browser</a>
+          <a href="whistleaks.html"><svg width="16" height="16"><use href="#i-megaphone"/></svg>Whistleaks</a>
+          <a href="vpn.html"><svg width="16" height="16"><use href="#i-lock"/></svg>Genesis VPN</a>
+          <a href="hosting.html"><svg width="16" height="16"><use href="#i-server"/></svg>Tor Hosting</a>
+          <a href="metamarket.html"><svg width="16" height="16"><use href="#i-coin"/></svg>Meta Market</a>
+          <a href="foodtracker.html"><svg width="16" height="16"><use href="#i-bowl"/></svg>Food Tracker</a>
+        </div>
+      </div>
+      <a href="contact.html" data-nav="contact.html">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="contact.html" class="btn btn--primary btn--sm">Get in touch</a>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav__mobile">
+    <a href="index.html" data-nav="index.html">Home</a>
+    <a href="about.html" data-nav="about.html">About</a>
+    <a href="orion.html">Orion Browser</a>
+    <a href="whistleaks.html">Whistleaks</a>
+    <a href="vpn.html">Genesis VPN</a>
+    <a href="hosting.html">Tor Hosting</a>
+    <a href="metamarket.html">Meta Market</a>
+    <a href="foodtracker.html">Food Tracker</a>
+    <a href="contact.html" data-nav="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn--primary btn--block">Get in touch</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero hero--page">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero__inner">
+      <div class="hero__content">
+        <span class="eyebrow">Food Tracker</span>
+        <h1>Food Tracker</h1>
+        <p class="lead">Your essential daily companion for tracking calorie intake, with a focus on traditional Pakistani cuisine. Perfect for anyone who loves the rich flavors of Pakistani dishes and wants to maintain a balanced diet.</p>
+        <div class="store-row">
+          <a href="https://drive.google.com/uc?export=download&id=143YLAx7wyPnOnp69kjwvph6uTRMRSEaC" target="_blank" rel="noopener" class="store-badge">
+            <svg width="24" height="24"><use href="#i-download"/></svg>
+            <span class="txt"><small>Download for</small><strong>Android</strong></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow eyebrow--teal">Amazing features</span>
+      <h2>Built around your daily routine</h2>
+      <p>Core features of this application are shown below.</p>
+    </div>
+    <div class="grid grid-3 reveal">
+      <div class="card">
+        <div class="icon-circle"><svg width="24" height="24"><use href="#i-grid"/></svg></div>
+        <h3>Responsive Design</h3>
+        <p>This app supports the majority of display resolutions and screen sizes, cross platform.</p>
+      </div>
+      <div class="card">
+        <div class="icon-circle icon-circle--teal"><svg width="24" height="24"><use href="#i-smartphone"/></svg></div>
+        <h3>Android Platform</h3>
+        <p>Available on multiple Android stores, including Samsung, Amazon, Huawei and the Play Store.</p>
+      </div>
+      <div class="card">
+        <div class="icon-circle"><svg width="24" height="24"><use href="#i-lock"/></svg></div>
+        <h3>Security by Need</h3>
+        <p>Fully customizable for your security needs — it can also help you open censored websites securely.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">App screenshots</span>
+      <h2>A look inside the app</h2>
+      <p>A quick look at Food Tracker's daily log and Pakistani cuisine database.</p>
+    </div>
+    <div class="app-shots reveal">
+      <div class="device-frame">
+        <div class="device-frame__screen">
+          <svg viewBox="0 0 200 380" width="100%">
+            <rect width="200" height="380" fill="var(--carbon-soft)"/>
+            <rect x="14" y="20" width="172" height="28" rx="8" fill="var(--panel-2)" stroke="var(--hairline)"/>
+            <rect x="26" y="29" width="80" height="10" rx="5" fill="var(--hairline)"/>
+            <circle cx="100" cy="118" r="50" fill="none" stroke="var(--amber)" stroke-opacity="0.55" stroke-width="10"/>
+            <circle cx="100" cy="118" r="50" fill="none" stroke="var(--teal)" stroke-opacity="0.7" stroke-width="10" stroke-dasharray="180 200" stroke-linecap="round" transform="rotate(-90 100 118)"/>
+            <svg x="80" y="98" width="40" height="40" style="color:var(--paper)"><use href="#i-bowl"/></svg>
+            <rect x="14" y="186" width="172" height="40" rx="10" fill="var(--panel)" stroke="var(--hairline)"/>
+            <rect x="14" y="234" width="172" height="40" rx="10" fill="var(--panel)" stroke="var(--hairline)"/>
+            <rect x="14" y="282" width="172" height="40" rx="10" fill="var(--panel)" stroke="var(--hairline)"/>
+          </svg>
+        </div>
+      </div>
+      <div class="device-frame">
+        <div class="device-frame__screen">
+          <svg viewBox="0 0 200 380" width="100%">
+            <rect width="200" height="380" fill="var(--carbon-soft)"/>
+            <rect x="14" y="20" width="172" height="28" rx="8" fill="var(--panel-2)" stroke="var(--hairline)"/>
+            <rect x="26" y="29" width="80" height="10" rx="5" fill="var(--hairline)"/>
+            <rect x="14" y="62" width="82" height="92" rx="10" fill="var(--panel)" stroke="var(--hairline)"/>
+            <rect x="104" y="62" width="82" height="92" rx="10" fill="var(--panel)" stroke="var(--hairline)"/>
+            <rect x="14" y="162" width="82" height="92" rx="10" fill="var(--panel)" stroke="var(--hairline)"/>
+            <rect x="104" y="162" width="82" height="92" rx="10" fill="var(--panel)" stroke="var(--hairline)"/>
+            <svg x="38" y="86" width="34" height="34" style="color:var(--amber-bright)"><use href="#i-bowl"/></svg>
+            <svg x="128" y="86" width="34" height="34" style="color:var(--teal-bright)"><use href="#i-bowl"/></svg>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="team">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">The team</span>
+      <h2>Meet the awesome team</h2>
+      <p>Meet our team of dedicated professionals who can help you turn your vision into reality.</p>
+    </div>
+    <div class="team-grid reveal">
+      <a href="https://www.linkedin.com/in/msmannan00" target="_blank" rel="noopener" class="team-card">
+        <div class="team-avatar">MM</div>
+        <h4>M. S. Mannan</h4>
+        <span class="role">Genesis Technologies</span>
+        <span class="social"><svg width="14" height="14"><use href="#i-linkedin"/></svg>View profile</span>
+      </a>
+      <a href="https://www.linkedin.com/in/muhammad-usama-raees-639140234" target="_blank" rel="noopener" class="team-card">
+        <div class="team-avatar">UR</div>
+        <h4>Muhammad Usama Raees</h4>
+        <span class="role">Genesis Technologies</span>
+        <span class="social"><svg width="14" height="14"><use href="#i-linkedin"/></svg>View profile</span>
+      </a>
+      <a href="https://www.linkedin.com/in/saqib-saeed-76610951" target="_blank" rel="noopener" class="team-card">
+        <div class="team-avatar">SS</div>
+        <h4>Saqib Saeed</h4>
+        <span class="role">Genesis Technologies</span>
+        <span class="social"><svg width="14" height="14"><use href="#i-linkedin"/></svg>View profile</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact-form">
+  <div class="container">
+    <div class="cta-band reveal" style="margin-bottom:3.5rem">
+      <div>
+        <h2>Download Food Tracker</h2>
+        <p>Your daily companion for tracking calorie intake, built around traditional Pakistani cuisine.</p>
+      </div>
+      <div class="store-row">
+        <a href="https://drive.google.com/uc?export=download&id=143YLAx7wyPnOnp69kjwvph6uTRMRSEaC" target="_blank" rel="noopener" class="store-badge">
+          <svg width="24" height="24"><use href="#i-download"/></svg>
+          <span class="txt"><small>Download for</small><strong>Android</strong></span>
+        </a>
+      </div>
+    </div>
+    <div class="grid grid-2" style="max-width:640px;margin:0 auto">
+      <div class="form-card" style="grid-column:1/-1">
+        <span class="eyebrow eyebrow--teal">Get started</span>
+        <h3 style="margin-bottom:0.6rem">Tell us about your requirements</h3>
+        <p style="font-size:0.92rem;margin-bottom:1.6rem">Have any questions? Reach out and we'll get back to you as early as possible.</p>
+        <form data-form>
+          <div class="form-grid">
+            <div class="field"><label for="f-fname">First name</label><input id="f-fname" type="text" name="first_name" required></div>
+            <div class="field"><label for="f-lname">Last name</label><input id="f-lname" type="text" name="last_name" required></div>
+            <div class="field full"><label for="f-email">Email</label><input id="f-email" type="email" name="email" required></div>
+            <div class="field full"><label for="f-message">Comment or message</label><textarea id="f-message" name="message" required></textarea></div>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Submit</button>
+          <div class="form-msg"><svg width="16" height="16"><use href="#i-check"/></svg>Thanks — we'll be in touch shortly.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="14" fill="none" stroke="var(--teal)" stroke-width="1.3" opacity="0.55"/>
+            <circle cx="16" cy="16" r="9.5" fill="none" stroke="var(--amber)" stroke-width="1.3" opacity="0.85"/>
+            <circle cx="16" cy="16" r="3.2" fill="var(--amber)"/>
+          </svg>
+          Genesis<span>.</span>
+        </div>
+        <p>Genesis Technologies is dedicated to helping businesses evolve their existing infrastructure into more secure, private Web 3.0 frameworks.</p>
+        <div class="footer__social">
+          <a href="https://www.facebook.com/people/Orion-Hiddentechnologies/100081006481170/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="16" height="16"><use href="#i-facebook"/></svg></a>
+          <a href="https://twitter.com/Oriontechnolog8" target="_blank" rel="noopener" aria-label="Twitter"><svg width="16" height="16"><use href="#i-twitter"/></svg></a>
+          <a href="https://www.instagram.com/accounts/login/?next=/orionhiddentechnologies/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="16" height="16"><use href="#i-instagram"/></svg></a>
+          <a href="https://www.linkedin.com/company/genesis-hidden-technologies/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="16" height="16"><use href="#i-linkedin"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Useful Links</h5>
+        <ul>
+          <li><a href="index.html#news">News</a></li>
+          <li><a href="index.html#process">Our Process</a></li>
+          <li><a href="index.html#team">Team</a></li>
+          <li><a href="index.html#contact-form">Knowledge Base</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="orion.html">Orion Browser</a></li>
+          <li><a href="whistleaks.html">Whistleaks</a></li>
+          <li><a href="vpn.html">Genesis VPN</a></li>
+          <li><a href="hosting.html">Tor Hosting</a></li>
+          <li><a href="foodtracker.html">Food Tracker</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year></span> Genesis Technologies. All rights reserved.</span>
+      <span>75 H2-Block, Wapda Town, Lahore, Pakistan</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
